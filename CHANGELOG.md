@@ -12,4 +12,5 @@
 
 ### 新增
 
+- 迁入 5 篇营销日志（2026-08-20 ~ 2026-10-09，含无声营销方法论、市场观察习惯、信任品与调研），自 quanttide-journal-of-meta-engineering 的 `quanttide-market/` 分目录迁入，源侧不留副本
 - 仓库初始化：README、CHANGELOG 与许可
